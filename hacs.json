@@ -2,5 +2,6 @@
   "name": "Dummy Device Tracker",
   "homeassistant": "2025.8.0",
   "zip_release": true,
-  "filename": "dummy_tracker.zip"
+  "filename": "dummy_tracker.zip",
+  "render_readme": true
 }
