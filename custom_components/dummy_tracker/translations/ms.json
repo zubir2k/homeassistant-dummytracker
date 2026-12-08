@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tambah penjejak peranti dummy",
+        "description": "Letakkan pin pada peta untuk menetapkan lokasi tetap penjejak dummy.",
+        "data": {
+          "location": "Lokasi",
+          "name": "Nama"
+        },
+        "data_description": {
+          "location": "Penjejak akan melaporkan koordinat ini secara kekal.",
+          "name": "Pilihan. Digunakan untuk nama peranti dan entiti. Biarkan kosong untuk menamakannya mengikut koordinat."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Penjejak dummy dengan nama ini sudah wujud."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Alihkan penjejak dummy",
+        "description": "Seret pin untuk menukar tempat penjejak ini melaporkan lokasinya.",
+        "data": {
+          "location": "Lokasi"
+        }
+      }
+    }
+  }
+}
