@@ -70,6 +70,12 @@ Various animals are commonly tracked for research, conservation, or other purpos
 - **Big Cats** 🐆 – Cheetahs, leopards, and lions wear GPS collars for wildlife research.  
 - **Bears & Wolves** 🐻🐺 – GPS collars help study their migration and habitat use.  
 
+## 🗑️ Removal
+
+1. Go to **Settings > Devices & services**, select **Dummy Device Tracker**, open the three-dot menu on the entry, and click **Delete**.
+2. Open **HACS** (or **Settings > Marketplace** on HA 2026.11+), find **Dummy Device Tracker**, and select **Remove**.
+3. Restart Home Assistant.
+
 ## And... just to be clear ⚠  
 This dummy tracker is intended for simulation and testing. Any form of misuse or reliance on this tracker for real-world scenarios is strongly discouraged. The developers are not responsible for any consequences arising from incorrect use of this tool. Use it at your own risk. No known tracking animals were harmed during the making of this integration. 🐾  
 

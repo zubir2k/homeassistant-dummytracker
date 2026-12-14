@@ -58,3 +58,28 @@ async def test_options_flow_moves_tracker(hass: HomeAssistant) -> None:
 
     assert await hass.config_entries.async_unload(entry.entry_id)
     assert entry.state is ConfigEntryState.NOT_LOADED
+
+
+async def test_diagnostics_redacts_coordinates(hass: HomeAssistant) -> None:
+    """Test diagnostics redacts configured latitude and longitude."""
+    from homeassistant.components.diagnostics import REDACTED
+    from custom_components.dummy_tracker.diagnostics import (
+        async_get_config_entry_diagnostics,
+    )
+
+    entry = MockConfigEntry(
+        domain=DOMAIN,
+        unique_id="dummy_tracker_Home",
+        data={**LOC, CONF_ENTITY_NAME: "Home"},
+        options={CONF_LATITUDE: 3.15, CONF_LONGITUDE: 101.71},
+        title="Home",
+    )
+    entry.add_to_hass(hass)
+
+    diag = await async_get_config_entry_diagnostics(hass, entry)
+
+    assert diag["entry"]["data"][CONF_LATITUDE] == REDACTED
+    assert diag["entry"]["data"][CONF_LONGITUDE] == REDACTED
+    assert diag["entry"]["options"][CONF_LATITUDE] == REDACTED
+    assert diag["entry"]["options"][CONF_LONGITUDE] == REDACTED
+    assert diag["entry"]["data"][CONF_ENTITY_NAME] == "Home"
