@@ -1,5 +1,6 @@
 ![logo@2x](https://github.com/user-attachments/assets/44277989-5174-48c8-b5a4-e10f042b15b3)
 
+[![GitHub Repo stars](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/stars.svg)](https://github.com/zubir2k/homeassistant-dummytracker/stargazers)
 [![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/hacs-default.svg)](https://github.com/hacs/default)
 [![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/hacs-integration.svg)](https://github.com/hacs/integration)
 [![Download Count](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/installs.svg)](https://analytics.home-assistant.io/)
