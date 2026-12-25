@@ -1,10 +1,10 @@
 ![logo@2x](https://github.com/user-attachments/assets/44277989-5174-48c8-b5a4-e10f042b15b3)
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
-[![hacs_badge](https://img.shields.io/badge/HACS-Integration-41BDF5.svg)](https://github.com/hacs/integration)
-![GitHub all releases](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=Download%20Count&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.dummy_tracker.total)
-[![Buy](https://img.shields.io/badge/Belanja-Coffee-yellow.svg)](https://zubirco.de/buymecoffee)
-[![GitHub Release](https://img.shields.io/github/release/zubir2k/homeassistant-dummytracker.svg)](https://github.com/zubir2k/homeassistant-dummytracker/releases/)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/hacs-default.svg)](https://github.com/hacs/default)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/hacs-integration.svg)](https://github.com/hacs/integration)
+[![Download Count](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/installs.svg)](https://analytics.home-assistant.io/)
+[![Buy](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/belanja-coffee.svg)](https://zubirco.de/buymecoffee)
+[![GitHub Release](https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/badges/release.svg)](https://github.com/zubir2k/homeassistant-dummytracker/releases/)
 
 ## What is it? 🧐  
 This integration creates a dummy `device_tracker` entity with GPS coordinates based on your selected location.  
